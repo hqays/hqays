@@ -7,7 +7,8 @@
 <p align="center">
   <a href="https://hqays.online">hqays.online</a> ·
   <a href="https://hqays.online/latka/">Latka</a> ·
-  <a href="https://twitch.tv/byrivvs">Twitch</a>
+  <a href="https://twitch.tv/byrivvs">Twitch</a> ·
+  <a href="https://t.me/hqaysDev">Telegram</a>
 </p>
 
 ---
