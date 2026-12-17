@@ -11,6 +11,8 @@
   <a href="https://t.me/hqaysDev">Telegram</a>
 </p>
 
+<p align="center"><img src="https://streak-stats.demolab.com/?user=hqays&theme=github-dark-blue&hide_border=true" alt="GitHub coding streak" /></p>
+
 ---
 
 ### Right now
