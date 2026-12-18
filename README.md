@@ -29,7 +29,7 @@
 | [Hand-Control-Video-player](https://github.com/hqays/Hand-Control-Video-player) | Switches videos by the number of fingers shown to a webcam | Python, OpenCV, MediaPipe |
 | [System-monitoring](https://github.com/hqays/System-monitoring-by-hqay.s) | Desktop monitor for CPU, RAM, disk and processes | Python |
 | [LEAR](https://github.com/hqays/LEAR) | Remote screen and sound monitoring over Tailscale | Python |
-| [console-c2s-chat](https://github.com/hqays/console-c2s-chat) | Client–server console chat over TCP sockets | C#, .NET |
+| [console-c2s-chat](https://github.com/hqays/console-c2s-chat) | Client-server console chat over TCP sockets | C#, .NET |
 | [ascii-cube.py](https://github.com/hqays/ascii-cube.py) | Spinning 3D cube drawn in the terminal | Python |
 
 ### Tools
